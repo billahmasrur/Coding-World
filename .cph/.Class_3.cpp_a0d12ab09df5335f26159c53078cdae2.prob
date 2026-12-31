@@ -1,0 +1,1 @@
+{"name":"Local: Class_3","url":"e:\\Coding world\\Class_3.cpp","tests":[{"id":1797135215275,"input":"4\nSayem 117 98\nSamira 83 96\nBillah 83 99\nMim 122 99","output":"Billah 83 99\nMim 122 99\nSayem 117 98\nSamira 83 96"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Coding world\\Class_3.cpp","group":"local","local":true}

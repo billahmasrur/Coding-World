@@ -1,0 +1,19 @@
+Memory two types.
+1. Stack (known as static memory)
+2. Heap (known as dynamic memory)
+Static or stack memory also known as compile time memory and
+dynamic or heap memory known as runtime memory.
+Difference between stack and heap memory
+1. Stack
+    a. Limited memory
+    for ex: int ar[5]. Memory fixes its size according to the array size.
+    As a result later when we try to increase the array size, it is not possible for stack memory
+    to increase the size of array.
+    b. Memory is automatically cleared after returning of a function.
+
+
+2. Heap memory
+    a. Not unlimited but more than stack memory.
+    from the example of stack memory, increasing of array size at later is possible in this memory.
+    Because this memory does not fixes its size according to the size of declared array.
+    b. Don't automatically cleared. Cleared according to user instruction.

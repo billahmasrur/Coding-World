@@ -1,0 +1,15 @@
+Class is datatype. Its contain a group of data. 
+Datatype two type. 
+1. built in datatype such as int,char,double.
+2. Use defined datatype. Such as class which contain a group of datatype.
+such as a group or a class contain 4 types of data type. like int,float,char,array.
+here user decide which datatype will stay under class and which not. 
+
+Object is a one kind of variable. Object is a variable of user defined datatype
+or in simple language, object is a variable of a class.
+For example : class rakib [here class is user defined datatype and rakib is variable of user defined datatype or object].
+Summary : 
+Situation like when we need a group of data, through normal array it is not 
+possible to handle the situation. At this condition, class is needed to handle the
+situation as it contain a group of datatype and data. Which group we need, just call
+the group(class) and have the data. 
